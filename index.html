@@ -164,6 +164,18 @@
                             <label for="python">Python</label>
                             <input type="checkbox" id="python" name="tecnologias" value="python">
                         </div>
+
+                        <div>
+                            <label for="linguagem-aprender">Qual linguagem de programação deseja aprender?</label>
+                            <input list="lista-linguagens" id="linguagem-aprender" name="linguagem-aprender" placeholder="Escolha ou digite uma linguagem">
+                            <datalist id="lista-linguagens">
+                                <option value="Javascript">
+                                <option value="Python">
+                                <option value="C#">
+                                <option value="Java">
+                                <option value="PHP">
+                            </datalist>
+                        </div>
                     </fieldset>
 
                     <fieldset>
@@ -182,6 +194,11 @@
                         <div>
                             <label for="nivel-avancado">Avançado</label>
                             <input type="radio" id="nivel-avancado" name="nivel_experiencia" value="avancado" required>                       
+                        </div>
+
+                        <div>
+                            <label for="experiencia-tech">Conte-nos um pouco sobre sua experiência com tecnologia</label>
+                            <textarea id="experiencia-tech" name="experiencia-tech" rows="4" placeholder="Fale sobre seus estudos, projetos ou contato prévio com a programação..."></textarea>
                         </div>
                     </fieldset>
 
